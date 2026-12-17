@@ -8,5 +8,9 @@
 <a href="www.linkedin.com/in/isadora-ferrarii">Linkedin</a>
 <br>
 <a href="mailto:isadoraferrari2007@gmail.com">Email</a>
-<p align ="center"> <img src = "https://skillicons.dev/icons?i=js,html,css,java,cpp,php,python,docker,figma,postgres,autocad" /></p>
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,html,css,java,cpp,php,docker,figma,postgres,autocad" />
+  </a>
+</p>
 
