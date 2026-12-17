@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&color=9C27F5&pause=1000&center=true&vCenter=true&width=600&lines=Hi,+I%27m+Isadora+Ferrari+👋;" alt="Typing SVG" />
-</p>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=AA39F7&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Isadora+Ferrari+%F0%9F%91%8B" alt="Typing SVG" /></a>
 <h2>🔭 About me</h2>
 <p> - Studying Information Systems at UFJF <br>
     - IT Technician from IFMG - Ouro Branco
