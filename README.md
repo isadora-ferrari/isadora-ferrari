@@ -5,7 +5,7 @@
     - IT Technician from IFMG - Ouro Branco
 </p>
 <h2>📫 How to reach me:</h2>
-<a href="www.linkedin.com/in/isadora-ferrarii">Linkedin</a>
+<a href="https://www.linkedin.com/in/isadora-ferrarii/">Linkedin</a>
 <br>
 <a href="mailto:isadoraferrari2007@gmail.com">Email</a>
 <p align="center">
